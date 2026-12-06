@@ -12,8 +12,6 @@
   <a href="https://weizwz.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/nav-home-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./img/nav-home-light.svg"><img alt="weizwz.com" src="./img/nav-home-light.svg"></picture></a>&nbsp;<a href="https://tools.weizwz.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/nav-tools-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./img/nav-tools-light.svg"><img alt="tools.weizwz.com" src="./img/nav-tools-light.svg"></picture></a>&nbsp;<a href="https://note.weizwz.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/nav-note-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./img/nav-note-light.svg"><img alt="note.weizwz.com" src="./img/nav-note-light.svg"></picture></a>&nbsp;<a href="https://github.com/weizwz"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/nav-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./img/nav-github-light.svg"><img alt="GitHub" src="./img/nav-github-light.svg"></picture></a>&nbsp;<a href="https://gitee.com/weizwz"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/nav-gitee-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./img/nav-gitee-light.svg"><img alt="Gitee" src="./img/nav-gitee-light.svg"></picture></a>&nbsp;<a href="mailto:weizwz@foxmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/nav-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./img/nav-email-light.svg"><img alt="Email" src="./img/nav-email-light.svg"></picture></a>
 </p>
 
-<br>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./img/sec-stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./img/sec-stack-light.svg">
@@ -28,12 +26,24 @@
   </picture>
 </p>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/sec-stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./img/sec-stats-light.svg">
+  <img alt="02 / GITHUB STATS" width="100%" src="./img/sec-stats-light.svg">
+</picture>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./img/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./img/stats-light.svg">
+    <img alt="GitHub Stats" width="100%" src="./img/stats-light.svg">
+  </picture>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./img/sec-activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./img/sec-activity-light.svg">
-  <img alt="02 / CONTRIBUTION" width="100%" src="./img/sec-activity-light.svg">
+  <img alt="03 / CONTRIBUTION" width="100%" src="./img/sec-activity-light.svg">
 </picture>
 
 <!-- snake contribution -->
