@@ -72,12 +72,11 @@
     <rect x="448" y="26" width="364" height="1.5" fill="url(#shimmer-dark)" class="scan-line"/>
   </g>
 
-  <!-- IDE Code Lines -->
-  <text x="466" y="88" class="mono" font-size="11.5" fill="#94a3b8"><tspan fill="#c084fc">export const</tspan> <tspan fill="#38bdf8">weizwz</tspan> = &#123;</text>
-  <text x="466" y="112" class="mono" font-size="11.5" fill="#94a3b8">  role: <tspan fill="#4ade80">&quot;Full-Stack Developer&quot;</tspan>,</text>
-  <text x="466" y="136" class="mono" font-size="11.5" fill="#94a3b8">  focus: [<tspan fill="#4ade80">&quot;AI&quot;</tspan>, <tspan fill="#4ade80">&quot;WEB&quot;</tspan>, <tspan fill="#4ade80">&quot;Self-Media&quot;</tspan>, <tspan fill="#4ade80">&quot;Tech&quot;</tspan>],</text>
-  <text x="466" y="160" class="mono" font-size="11.5" fill="#94a3b8">  motto: <tspan fill="#fbbf24">&quot;知之为知之，不知为不知&quot;</tspan>,</text>
-  <text x="466" y="184" class="mono" font-size="11.5" fill="#94a3b8">  link: <tspan fill="#38bdf8">https://weizwz.com</tspan>,</text>
-  <text x="466" y="208" class="mono" font-size="11.5" fill="#94a3b8">  status: <tspan fill="#34d399">&quot;Building &amp; Sharing&quot;</tspan></text>
-  <text x="466" y="232" class="mono" font-size="11.5" fill="#94a3b8">&#125;</text>
+  <!-- IDE Code Lines (with 2-space indent) -->
+  <text x="466" y="94" class="mono" font-size="11.5" fill="#94a3b8"><tspan fill="#c084fc">export const</tspan> <tspan fill="#38bdf8">weizwz</tspan> = &#123;</text>
+  <text x="480" y="120" class="mono" font-size="11.5" fill="#94a3b8">role: <tspan fill="#4ade80">&quot;Full-Stack Developer&quot;</tspan>,</text>
+  <text x="480" y="146" class="mono" font-size="11.5" fill="#94a3b8">focus: [<tspan fill="#4ade80">&quot;AI&quot;</tspan>, <tspan fill="#4ade80">&quot;WEB&quot;</tspan>, <tspan fill="#4ade80">&quot;Self-Media&quot;</tspan>, <tspan fill="#4ade80">&quot;Tech&quot;</tspan>],</text>
+  <text x="480" y="172" class="mono" font-size="11.5" fill="#94a3b8">link: <tspan fill="#38bdf8">https://weizwz.com</tspan>,</text>
+  <text x="480" y="198" class="mono" font-size="11.5" fill="#94a3b8">status: <tspan fill="#34d399">&quot;Building &amp; Sharing&quot;</tspan></text>
+  <text x="466" y="224" class="mono" font-size="11.5" fill="#94a3b8">&#125;</text>
 </svg>

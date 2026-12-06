@@ -27,23 +27,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./img/sec-stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./img/sec-stats-light.svg">
-  <img alt="02 / GITHUB STATS" width="100%" src="./img/sec-stats-light.svg">
-</picture>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./img/stats-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./img/stats-light.svg">
-    <img alt="GitHub Stats" width="100%" src="./img/stats-light.svg">
-  </picture>
-</p>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./img/sec-activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./img/sec-activity-light.svg">
-  <img alt="03 / CONTRIBUTION" width="100%" src="./img/sec-activity-light.svg">
+  <img alt="02 / CONTRIBUTION" width="100%" src="./img/sec-activity-light.svg">
 </picture>
 
 <!-- snake contribution -->
