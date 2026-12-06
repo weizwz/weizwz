@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="292" viewBox="0 0 840 292" fill="none">
+  <defs>
+    <pattern id="dots-light" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <pattern id="hatch-light" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#e2e8f0" stroke-width="1" opacity="0.7"/>
+    </pattern>
+    <linearGradient id="shimmer-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ide-clip-light">
+      <rect x="456" y="26" width="356" height="240" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 0.75; }
+      70% { transform: scale(2.1); opacity: 0; }
+      100% { transform: scale(2.1); opacity: 0; }
+    }
+    @keyframes scan {
+      0% { transform: translateX(-356px); }
+      100% { transform: translateX(356px); }
+    }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulse 2.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .scan-line { animation: scan 4.5s ease-in-out infinite; }
+  </style>
+
+  <!-- Base Canvas -->
+  <rect x="0.5" y="0.5" width="839" height="291" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="1" y="1" width="838" height="290" rx="13" fill="url(#dots-light)"/>
+  <!-- Tailwind-style hatched side strip -->
+  <rect x="1" y="1" width="18" height="290" rx="4" fill="url(#hatch-light)"/>
+  <line x1="19" y1="1" x2="19" y2="291" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Left Content -->
+  <text x="40" y="42" class="mono" font-size="11.5" fill="#64748b">weizwz <tspan fill="#2563eb">/</tspan> profile</text>
+
+  <!-- Status Pill -->
+  <rect x="40" y="56" width="188" height="24" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <circle cx="54" cy="68" r="3.5" fill="#10b981" class="pulse-ring"/>
+  <circle cx="54" cy="68" r="3.5" fill="#10b981"/>
+  <text x="66" y="72" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.5" fill="#2563eb">FULL-STACK DEVELOPER</text>
+
+  <!-- Hero Title + Blinking Cursor -->
+  <text x="40" y="132" class="sans" font-size="33" font-weight="800" letter-spacing="-0.8" fill="#0f172a">&gt;_ Hello, Friend</text>
+  <rect x="308" y="105" width="12" height="30" rx="2" fill="#2563eb" class="cursor"/>
+
+  <!-- Subtitle -->
+  <text x="40" y="172" class="sans" font-size="14" fill="#475569">Building clean interfaces, developer tools</text>
+  <text x="40" y="194" class="sans" font-size="14" fill="#475569">&amp; AI-driven web experiences.</text>
+
+  <!-- Bottom Metadata -->
+  <line x1="40" y1="226" x2="424" y2="226" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="40" y="250" class="mono" font-size="11.5" fill="#64748b">Xi&apos;an, China  ·  weizwz@foxmail.com</text>
+
+  <!-- Right IDE Card (always sleek dark) -->
+  <rect x="456" y="26" width="356" height="240" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <g clip-path="url(#ide-clip-light)">
+    <!-- Top bar -->
+    <rect x="456" y="26" width="356" height="34" fill="#1e293b"/>
+    <circle cx="474" cy="43" r="4.5" fill="#ff5f56"/>
+    <circle cx="490" cy="43" r="4.5" fill="#ffbd2e"/>
+    <circle cx="506" cy="43" r="4.5" fill="#27c93f"/>
+    <!-- Tab -->
+    <rect x="524" y="31" width="84" height="29" rx="5" fill="#0f172a"/>
+    <rect x="524" y="31" width="84" height="2" fill="#2563eb"/>
+    <text x="537" y="49" class="mono" font-size="11" fill="#e2e8f0">profile.ts</text>
+    <text x="622" y="49" class="mono" font-size="11" fill="#64748b">stack.json</text>
+    <!-- Shimmer line -->
+    <rect x="456" y="26" width="356" height="1.5" fill="url(#shimmer-light)" class="scan-line"/>
+  </g>
+
+  <!-- IDE Code Lines -->
+  <text x="476" y="88" class="mono" font-size="12" fill="#94a3b8"><tspan fill="#c084fc">const</tspan> <tspan fill="#38bdf8">weizwz</tspan> = &#123;</text>
+  <text x="476" y="112" class="mono" font-size="12" fill="#94a3b8">  role: <tspan fill="#4ade80">&quot;Full-Stack Developer&quot;</tspan>,</text>
+  <text x="476" y="136" class="mono" font-size="12" fill="#94a3b8">  focus: [<tspan fill="#4ade80">&quot;Vue&quot;</tspan>, <tspan fill="#4ade80">&quot;React&quot;</tspan>, <tspan fill="#4ade80">&quot;Next.js&quot;</tspan>],</text>
+  <text x="476" y="160" class="mono" font-size="12" fill="#94a3b8">  tools: <tspan fill="#4ade80">&quot;tools.weizwz.com&quot;</tspan>,</text>
+  <text x="476" y="184" class="mono" font-size="12" fill="#94a3b8">  motto: <tspan fill="#fbbf24">&quot;知之为知之，不知为不知&quot;</tspan>,</text>
+  <text x="476" y="208" class="mono" font-size="12" fill="#94a3b8">  status: <tspan fill="#34d399">&quot;Open to collaborate&quot;</tspan></text>
+  <text x="476" y="232" class="mono" font-size="12" fill="#94a3b8">&#125;;</text>
+</svg>

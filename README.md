@@ -1,48 +1,99 @@
-# >_ Hello, Friend <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" height="28px">
-[![Portfolio](https://img.shields.io/badge/Homepage-weizwz-%234096ff)](https://weizwz.com)
-[![Github](https://img.shields.io/github/followers/weizwz?style=social)](https://github.com/weizwz/)
-![GitHub User's stars](https://img.shields.io/github/stars/weizwz)
+<p align="center">
+  <a href="https://weizwz.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./img/hero-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./img/hero-light.svg">
+      <img alt="weizwz profile hero" width="100%" src="./img/hero-light.svg">
+    </picture>
+  </a>
+</p>
 
-<a href="https://weizwz.com">
-  <img align="left" alt="Home Page" width="200px" src="./img/coding.svg" />
-</a>  
-
-<a href="https://github.com/weizwz">
-  <img align="left" alt="github's code" width="30px" src="https://api.iconify.design/simple-icons/github.svg" />
-</a>  
-<a href="https://gitee.com/weizwz">
-  <img align="left" alt="gitee's code" width="30px" src="https://api.iconify.design/simple-icons/gitee.svg" />
-</a>  
-<a href="https://note.weizwz.com">
-  <img align="left" alt="my blog" width="32px" src="./img/logo_dark.svg" />
-</a>  
+<p align="center">
+  <a href="https://weizwz.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./img/nav-home-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./img/nav-home-light.svg">
+      <img alt="weizwz.com" src="./img/nav-home-light.svg">
+    </picture>
+  </a>
+  <a href="https://tools.weizwz.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./img/nav-tools-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./img/nav-tools-light.svg">
+      <img alt="tools.weizwz.com" src="./img/nav-tools-light.svg">
+    </picture>
+  </a>
+  <a href="https://note.weizwz.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./img/nav-note-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./img/nav-note-light.svg">
+      <img alt="note.weizwz.com" src="./img/nav-note-light.svg">
+    </picture>
+  </a>
+  <a href="https://github.com/weizwz">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./img/nav-github-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./img/nav-github-light.svg">
+      <img alt="GitHub" src="./img/nav-github-light.svg">
+    </picture>
+  </a>
+  <a href="https://gitee.com/weizwz">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./img/nav-gitee-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./img/nav-gitee-light.svg">
+      <img alt="Gitee" src="./img/nav-gitee-light.svg">
+    </picture>
+  </a>
+  <a href="mailto:weizwz@foxmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./img/nav-email-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./img/nav-email-light.svg">
+      <img alt="Email" src="./img/nav-email-light.svg">
+    </picture>
+  </a>
+</p>
 
 <br>
-<br>
-<br>
 
-**Languages Known:**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/sec-featured-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./img/sec-featured-light.svg">
+  <img alt="01 / FEATURED" width="100%" src="./img/sec-featured-light.svg">
+</picture>
 
-<code><img width="32" alt="javascript" src="https://api.iconify.design/material-icon-theme/javascript.svg"></code>
-<code><img width="32" alt="typescript" src="https://api.iconify.design/material-icon-theme/typescript.svg"></code>
-<code><img width="32" alt="sass" src="https://api.iconify.design/material-icon-theme/sass.svg"></code>
-<code><img width="32" alt="nodejs" src="https://api.iconify.design/material-icon-theme/nodejs.svg"></code>
-<code><img width="32" alt="vue" src="https://api.iconify.design/material-icon-theme/vue.svg"></code>
-<code><img width="32" alt="react" src="https://api.iconify.design/material-icon-theme/react.svg"></code>
-<code><img width="32" alt="Nextjs" src="https://api.iconify.design/devicon/nextjs.svg"></code>
-<code><img width="32" alt="Vite" src="https://api.iconify.design/material-icon-theme/vite.svg" title="Vite"/></code>
-<code><img width="32" alt="webpack" src="https://api.iconify.design/material-icon-theme/webpack.svg"></code>
-<code><img width="32" alt="tailwindcss" src="https://api.iconify.design/material-icon-theme/tailwindcss.svg"></code>
-<code><img width="32" alt="element-plus" src="https://api.iconify.design/ep/element-plus.svg?color=%23409eff"></code>
-<code><img width="32" alt="微信小程序" src="https://api.iconify.design/mingcute/wechat-miniprogram-fill.svg?color=%231FB85C"></code>
-<code><img width="32" alt="git" src="https://api.iconify.design/material-icon-theme/git.svg"></code>
-<code><img width="32" alt="terminal" src="https://api.iconify.design/mynaui/terminal-solid.svg?color=%231d1d1d"></code>
-<code><img width="32" alt="photoshop" src="https://api.iconify.design/iconoir/adobe-photoshop-solid.svg?color=%2331a8ff"></code>
-<code><img width="32" alt="vscode" src="https://api.iconify.design/material-icon-theme/vscode.svg"></code>
+<p align="center">
+  <a href="https://weizwz.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./img/featured-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./img/featured-light.svg">
+      <img alt="weizwz.com" width="100%" src="./img/featured-light.svg">
+    </picture>
+  </a>
+</p>
 
 <br>
 
-✍ Reach Me @: weizwz@foxmail.com
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/sec-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./img/sec-stack-light.svg">
+  <img alt="02 / TECH STACK" width="100%" src="./img/sec-stack-light.svg">
+</picture>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./img/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./img/stack-light.svg">
+    <img alt="Tech Stack" width="100%" src="./img/stack-light.svg">
+  </picture>
+</p>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/sec-activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./img/sec-activity-light.svg">
+  <img alt="03 / CONTRIBUTION" width="100%" src="./img/sec-activity-light.svg">
+</picture>
 
 <!-- snake contribution -->
 <picture>
