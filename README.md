@@ -31,9 +31,10 @@
     <source media="(prefers-color-scheme: dark)" srcset="./img/sec-activity-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./img/sec-activity-light.svg">
     <img alt="02 / CONTRIBUTION" width="100%" src="./img/sec-activity-light.svg">
-  </picture><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/weizwz/weizwz/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/weizwz/weizwz/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/weizwz/weizwz/output/github-contribution-grid-snake.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" style="margin-top:-30px;" srcset="https://raw.githubusercontent.com/weizwz/weizwz/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" style="margin-top:-30px;" srcset="https://raw.githubusercontent.com/weizwz/weizwz/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" style="margin-top:-30px;" src="https://raw.githubusercontent.com/weizwz/weizwz/output/github-contribution-grid-snake.svg">
   </picture>
 </p>

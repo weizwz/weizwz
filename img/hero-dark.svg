@@ -51,7 +51,7 @@
   <rect x="288" y="93" width="12" height="30" rx="2" fill="#38bdf8" class="cursor"/>
 
   <!-- Subtitle -->
-  <text x="32" y="152" class="sans" font-size="13.5" font-weight="500" letter-spacing="0.3" fill="#8b949e">SHARE AI WORLD &amp; EMBRACE FUTURE</text>
+  <text x="32" y="152" class="sans" font-size="13.5" font-weight="500" letter-spacing="0.3" fill="#8b949e">share AI world, embrace future</text>
 
   <!-- Bottom Metadata -->
   <line x1="32" y1="180" x2="416" y2="180" stroke="#30363d" stroke-width="1" stroke-dasharray="3 3"/>
