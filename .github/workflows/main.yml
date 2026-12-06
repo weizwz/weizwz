@@ -31,6 +31,23 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: trim top whitespace in snake SVGs
+        run: |
+          python3 -c '
+          import glob, re
+          for path in glob.glob("dist/*.svg"):
+              with open(path, "r", encoding="utf-8") as f:
+                  svg = f.read()
+              svg = re.sub(
+                  r"viewBox=\"-?\d+\s+-?\d+\s+\d+\s+\d+\"\s+width=\"\d+\"\s+height=\"\d+\"",
+                  "viewBox=\"-8 -14 864 174\" width=\"864\" height=\"174\"",
+                  svg,
+                  count=1,
+              )
+              with open(path, "w", encoding="utf-8") as f:
+                  f.write(svg)
+          '
           
           
       # push the content of <build_dir> to a branch
